@@ -25,6 +25,7 @@ dependencies = [
   "tqdm>=4.67",            # progress bars
   "python-dotenv>=1.0",    # the API key lives in .env, never in the code
   "openai>=1.109",         # OpenRouter speaks the OpenAI protocol (labs 4-6)
+  "pydantic>=2.9",         # structured outputs: the judges answer through a schema (labs 4, 8)
   "faiss-cpu>=1.9",        # dense index (lab 5)
   "rank-bm25>=0.2.2",      # lexical baseline (lab 5)
   "langgraph>=0.6",        # the agent graph (lab 6)
